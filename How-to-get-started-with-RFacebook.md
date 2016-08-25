@@ -4,7 +4,7 @@ This small guide will guide you through the process of getting a Facebook App an
 
 **Required packages:** `RFacebook`, `httr`
 
-**Disclaimer:** This guide works with `httr` (1.2.1) and `RFacebook`(0.6.6). The following steps might change due to Facebook UI/UX changes in the future.
+**Disclaimer:** This guide works with `httr` (1.2.1) and `RFacebook`(0.6.6). The following steps might change due to Facebook UI/UX changes in the future. This guide follows [@darogzic](https://github.com/daroczig)'s guide for the [fbRads package](https://github.com/cardcorp/fbRads).
 
 ## Get your Facebook App
 
